@@ -15,7 +15,6 @@ Jeder Push auf `main` geht nach ein bis zwei Minuten online.
 
 ## Vor dem echten Start
 
-- Termine, Preise, Adresse und E-Mail sind Platzhalter.
 - Impressum und Datenschutzerklärung fehlen noch.
 - Danach in `index.html` die Zeile mit `noindex` löschen, damit Suchmaschinen die Seite finden.
 
